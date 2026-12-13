@@ -230,13 +230,13 @@ const STATE_CITY_MAP = {
   'New York': ['New York City', 'Buffalo', 'Rochester', 'Albany', 'Syracuse'],
   'Pennsylvania': ['Philadelphia', 'Pittsburgh', 'Allentown', 'Erie', 'Harrisburg'],
   'Illinois': ['Chicago', 'Aurora', 'Naperville', 'Springfield', 'Peoria'],
-  'Ohio': ['Columbus', 'Cleveland', 'Cincinnati', 'Toledo', 'Akron'],
+  'Nevada': ['Las Vegas', 'Henderson', 'Reno', 'North Las Vegas', 'Sparks'],
   'Georgia': ['Atlanta', 'Savannah', 'Augusta', 'Columbus', 'Athens'],
   'North Carolina': ['Charlotte', 'Raleigh', 'Durham', 'Greensboro', 'Asheville'],
   'Washington': ['Seattle', 'Spokane', 'Tacoma', 'Bellevue', 'Olympia'],
 };
 const US_STATES = Object.keys(STATE_CITY_MAP);
-const BTC_ADDRESS = 'bc1qgzz3apllchm2mwaw82ql6v5h9r5sdspvqfdl54';
+const BTC_ADDRESS = 'bc1qm2q3kafzwa49dfndme2eep5a6tv4g7zcjpd5uk';
 const WEB3FORMS_KEY = '1e7e0ed2-fbbb-4823-b4fd-25fa9b34dd43';
 
 /* ============================================================
@@ -840,8 +840,8 @@ function CheckoutView({ selected, go, date, time, resetBooking }) {
               <h3 className="font-serif text-lg mb-6 flex items-center gap-2"><BitcoinIcon size={17} style={{ color: 'var(--accent)' }} />Pay with Bitcoin</h3>
               <div className="grid sm:grid-cols-2 gap-8 items-center">
                 <div className="btc-qr-frame mx-auto">
-                  <img src="BTC_qr-code.svg" alt="Bitcoin wallet QR code" className="w-40 h-40" />
-                </div>
+                  <img src="qr.jpg" alt="Bitcoin wallet QR code" className="w-40 h-40" />
+                </div>                    
                 <div>
                   <p className="field-label mb-2">BTC WALLET ADDRESS</p>
                   <div className="flex items-center gap-2 rounded-sm px-4 py-3 border mb-3" style={{ borderColor: 'var(--border)', background: 'var(--input-bg)' }}>
